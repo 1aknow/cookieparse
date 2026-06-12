@@ -1,0 +1,15 @@
+{
+  "name": "cookieparse",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Parse Set-Cookie headers into a table with flags and effective expiry.",
+  "author": "Pablo Silva",
+  "bin": {
+    "cookieparse": "src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}
