@@ -33,6 +33,11 @@ test("negative max-age is reported as expired", () => {
   assert.equal(expiryLabel(cookie, NOW), "expired");
 });
 
+test("max-age zero is already expired", () => {
+  const cookie = parseSetCookie("t=1; Max-Age=0");
+  assert.equal(expiryLabel(cookie, NOW), "expired");
+});
+
 test("session cookies have no expiry", () => {
   const cookie = parseSetCookie("t=1");
   assert.equal(expiryLabel(cookie, NOW), "session");
